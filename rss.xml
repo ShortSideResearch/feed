@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:01:14 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$SHAZ +19% at $20.51</title>
+      <description><![CDATA[$SHAZ +19% at $20.51
+Pre-market watch.
+Squeeze 5/10 · ETB · WAIT FOR FAILURE
+
+35% reported short interest.]]></description>
+      <link>https://x.com/ShortSideIO/status/2127387475442274360</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2127387475442274360</guid>
+      <pubDate>Mon, 30 Nov 2026 13:01:14 GMT</pubDate>
+    </item>
     <item>
       <title>$SPRC +21% at $1.21</title>
       <description><![CDATA[$SPRC +21% at $1.21
@@ -552,17 +563,6 @@ Squeeze 6/10 · HTB · WAIT FOR FAILURE
       <link>https://x.com/ShortSideIO/status/2125575404622876951</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2125575404622876951</guid>
       <pubDate>Wed, 25 Nov 2026 13:00:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>$OMH +16% at $4.32</title>
-      <description><![CDATA[$OMH +16% at $4.32
-Pre-market watch.
-Squeeze 7/10 · HTB · WAIT FOR FAILURE
-
-No clear catalyst: Ohmyhome's Nasdaq bid-price compliance announcement and the older Univest Securities financing announcement do not establish a fresh operating driver.]]></description>
-      <link>https://x.com/ShortSideIO/status/2125575388147687829</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2125575388147687829</guid>
-      <pubDate>Wed, 25 Nov 2026 13:00:39 GMT</pubDate>
     </item>
   </channel>
 </rss>
