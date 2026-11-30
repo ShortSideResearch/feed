@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:00:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:00:42 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$CNTY +16% at $0.36</title>
+      <description><![CDATA[$CNTY +16% at $0.36
+Pre-market watch.
+Squeeze 3/10 · ETB · WAIT FOR FAILURE
+
+No clear catalyst explains the current gap; Century Casinos' earnings headlines cite losses and revenue misses, but sparse premarket trading makes an immediate short unattractive despite easy borrow.]]></description>
+      <link>https://x.com/ShortSideIO/status/2127417538636292454</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2127417538636292454</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:42 GMT</pubDate>
+    </item>
     <item>
       <title>$INLF +18% at $2.85</title>
       <description><![CDATA[$INLF +18% at $2.85
@@ -550,17 +561,6 @@ No clear catalyst explains the gap; Netcapital's Nasdaq filing-compliance extens
       <link>https://x.com/ShortSideIO/status/2126301855164834302</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2126301855164834302</guid>
       <pubDate>Fri, 27 Nov 2026 13:07:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>$WETO +29% at $0.69</title>
-      <description><![CDATA[$WETO +29% at $0.69
-Pre-market watch.
-Squeeze 6/10 · HTB · WAIT FOR FAILURE · Delist risk
-
-No clear catalyst explains the gap; Wetour's temporary ATM-sales pause and Vantrapower AI-power infrastructure launch support the narrative, so shorts should await a failed breakout.]]></description>
-      <link>https://x.com/ShortSideIO/status/2126301840396718367</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2126301840396718367</guid>
-      <pubDate>Fri, 27 Nov 2026 13:07:19 GMT</pubDate>
     </item>
   </channel>
 </rss>
