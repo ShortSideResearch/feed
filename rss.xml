@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:00:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:00:43 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$CBIO +33% at $17.41</title>
+      <description><![CDATA[$CBIO +33% at $17.41
+Pre-market watch.
+Squeeze 4/10 · ETB · SHORT READY
+
+No clear catalyst for the current gap.]]></description>
+      <link>https://x.com/ShortSideIO/status/2127749731283767729</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2127749731283767729</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:43 GMT</pubDate>
+    </item>
     <item>
       <title>$LAES +34% at $1.83</title>
       <description><![CDATA[$LAES +34% at $1.83
@@ -552,17 +563,6 @@ No clear catalyst; Uni-Fuels' bid-price compliance announcement and older 5 pric
       <link>https://x.com/ShortSideIO/status/2126330230210175320</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2126330230210175320</guid>
       <pubDate>Fri, 27 Nov 2026 15:00:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>$SLNH +10% at $0.34</title>
-      <description><![CDATA[$SLNH +10% at $0.34
-Pre-market watch.
-Squeeze 3/10 · ETB · WAIT FOR FAILURE
-
-Soluna's earnings coverage reports 109.3 million in cash and construction starting at Kati 2 and Dorothy 3 without signed leases, creating an execution-risk thesis tempered by reported liquidity.]]></description>
-      <link>https://x.com/ShortSideIO/status/2126302080831037698</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2126302080831037698</guid>
-      <pubDate>Fri, 27 Nov 2026 13:08:16 GMT</pubDate>
     </item>
   </channel>
 </rss>
