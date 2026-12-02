@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:00:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:00:39 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$EONR +16% at $0.25</title>
+      <description><![CDATA[$EONR +16% at $0.25
+Pre-market watch.
+Squeeze 2/10 · ETB · WAIT FOR FAILURE
+
+EON's announcement that insiders purchased 296.]]></description>
+      <link>https://x.com/ShortSideIO/status/2128142302703210618</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2128142302703210618</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:39 GMT</pubDate>
+    </item>
     <item>
       <title>$POAS +16% at $3.02</title>
       <description><![CDATA[$POAS +16% at $3.02
@@ -552,17 +563,6 @@ Company announcements describe the MaNaDr ecosystem launch.]]></description>
       <link>https://x.com/ShortSideIO/status/2127749779753230401</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2127749779753230401</guid>
       <pubDate>Tue, 01 Dec 2026 13:00:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>$SEER +29% at $1.84</title>
-      <description><![CDATA[$SEER +29% at $1.84
-Pre-market watch.
-Squeeze 2/10 · ETB · WAIT FOR FAILURE
-
-The company announcement describes a modified Dutch auction tender to repurchase up to 40 million of its own shares.]]></description>
-      <link>https://x.com/ShortSideIO/status/2127749762149748862</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2127749762149748862</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:50 GMT</pubDate>
     </item>
   </channel>
 </rss>
