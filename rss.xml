@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:07:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:08:01 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$SRFM +18% at $0.47</title>
+      <description><![CDATA[$SRFM +18% at $0.47
+Pre-market watch.
+Squeeze 4/10 · ETB · SHORT READY
+
+No clear catalyst for the current gap.]]></description>
+      <link>https://x.com/ShortSideIO/status/2128113954333614358</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2128113954333614358</guid>
+      <pubDate>Wed, 02 Dec 2026 13:08:01 GMT</pubDate>
+    </item>
     <item>
       <title>$AMBR +19% at $0.76</title>
       <description><![CDATA[$AMBR +19% at $0.76
@@ -554,17 +565,6 @@ PMV's clinical announcement reports promising updated pivotal Phase 2 PYNNACLE d
       <link>https://x.com/ShortSideIO/status/2127417654709490083</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2127417654709490083</guid>
       <pubDate>Mon, 30 Nov 2026 15:01:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>$ALGS +13% at $3.14</title>
-      <description><![CDATA[$ALGS +13% at $3.14
-Pre-market watch.
-Squeeze 6/10 · HTB · WAIT FOR FAILURE
-
-No clear catalyst explains the current gap.]]></description>
-      <link>https://x.com/ShortSideIO/status/2127417633310204292</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2127417633310204292</guid>
-      <pubDate>Mon, 30 Nov 2026 15:01:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
