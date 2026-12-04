@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:00:23 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$GPRO +12% at $0.57</title>
+      <description><![CDATA[$GPRO +12% at $0.57
+Pre-market watch.
+Squeeze 2/10 · ETB · SHORT READY
+
+No clear catalyst: GoPro's older earnings coverage.]]></description>
+      <link>https://x.com/ShortSideIO/status/2128867011132559495</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2128867011132559495</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:23 GMT</pubDate>
+    </item>
     <item>
       <title>$PLAG +18% at $0.47</title>
       <description><![CDATA[$PLAG +18% at $0.47
@@ -554,17 +565,6 @@ VCI Global's company announcements describe expansion into mineral intelligence 
       <link>https://x.com/ShortSideIO/status/2128142269652119926</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2128142269652119926</guid>
       <pubDate>Wed, 02 Dec 2026 15:00:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>$SDOT +19% at $4.17</title>
-      <description><![CDATA[$SDOT +19% at $4.17
-Pre-market watch.
-Squeeze 8/10 · HTB · SQUEEZE TRAP
-
-Sadot's technology-integration update says trading platforms remain in controlled testing rather than establishing commercial deployment.]]></description>
-      <link>https://x.com/ShortSideIO/status/2128142253361377730</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2128142253361377730</guid>
-      <pubDate>Wed, 02 Dec 2026 15:00:27 GMT</pubDate>
     </item>
   </channel>
 </rss>
