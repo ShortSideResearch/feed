@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:00:22 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$PSQL +16% at $5.59</title>
+      <description><![CDATA[$PSQL +16% at $5.59
+Pre-market watch.
+Squeeze 4/10 · HTB · WAIT FOR FAILURE
+
+Pasqal's announcement expanding neutral-atom quantum-computer access through qBraid offers thematic support without disclosed contract economics.]]></description>
+      <link>https://x.com/ShortSideIO/status/2132490884583469313</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2132490884583469313</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:22 GMT</pubDate>
+    </item>
     <item>
       <title>$OLOX +17% at $0.33</title>
       <description><![CDATA[$OLOX +17% at $0.33
@@ -554,17 +565,6 @@ Squeeze 7/10 · HTB · SQUEEZE TRAP · Delist risk
       <link>https://x.com/ShortSideIO/status/2131041313634353376</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2131041313634353376</guid>
       <pubDate>Thu, 10 Dec 2026 15:00:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>$NMRA +18% at $0.36</title>
-      <description><![CDATA[$NMRA +18% at $0.36
-Pre-market watch.
-Squeeze 2/10 · ETB · SHORT READY
-
-No clear catalyst: Neumora's earlier 30 million private-placement and NMRA-215 prioritization announcement follows reported pivotal-trial failures.]]></description>
-      <link>https://x.com/ShortSideIO/status/2131041296668323997</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2131041296668323997</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:13 GMT</pubDate>
     </item>
   </channel>
 </rss>
