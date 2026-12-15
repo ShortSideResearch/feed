@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:00:08 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$BRUN +12% at $3.08</title>
+      <description><![CDATA[$BRUN +12% at $3.08
+Pre-market watch.
+Squeeze 4/10 · ETB · WAIT FOR FAILURE
+
+25% short interest raises squeeze exposure.]]></description>
+      <link>https://x.com/ShortSideIO/status/2132853216614416882</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2132853216614416882</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>$PLAY +19% at $6.08</title>
       <description><![CDATA[$PLAY +19% at $6.08
@@ -554,17 +565,6 @@ Quiver Quantitative reports an all-stock merger with Pinnacle Medicines alongsid
       <link>https://x.com/ShortSideIO/status/2131373592663507436</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2131373592663507436</guid>
       <pubDate>Fri, 11 Dec 2026 13:00:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>$SFIX +19% at $2.64</title>
-      <description><![CDATA[$SFIX +19% at $2.64
-Pre-market watch.
-Squeeze 2/10 · ETB · WAIT FOR FAILURE
-
-2% higher sales per client; shorts need a failed earnings repricing rather than assuming the gap is unsupported.]]></description>
-      <link>https://x.com/ShortSideIO/status/2131373575781364140</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2131373575781364140</guid>
-      <pubDate>Fri, 11 Dec 2026 13:00:35 GMT</pubDate>
     </item>
   </channel>
 </rss>
