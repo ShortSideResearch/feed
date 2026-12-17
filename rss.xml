@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:00:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:00:38 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$USDE +13% at $5.01</title>
+      <description><![CDATA[$USDE +13% at $5.01
+Pre-market watch.
+Squeeze 4/10 · ETB · WAIT FOR FAILURE
+
+No clear catalyst: the StablecoinX loss headline reports a 100.2 million loss despite revenue growth, which supports fundamental skepticism but does not explain the positive gap.]]></description>
+      <link>https://x.com/ShortSideIO/status/2133547917923508665</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2133547917923508665</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:38 GMT</pubDate>
+    </item>
     <item>
       <title>$ESYN +14% at $1.14</title>
       <description><![CDATA[$ESYN +14% at $1.14
@@ -556,17 +567,6 @@ No clear catalyst explains the gap.]]></description>
       <link>https://x.com/ShortSideIO/status/2132490900236550231</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2132490900236550231</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>$PSQL +16% at $5.59</title>
-      <description><![CDATA[$PSQL +16% at $5.59
-Pre-market watch.
-Squeeze 4/10 · HTB · WAIT FOR FAILURE
-
-Pasqal's announcement expanding neutral-atom quantum-computer access through qBraid offers thematic support without disclosed contract economics.]]></description>
-      <link>https://x.com/ShortSideIO/status/2132490884583469313</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2132490884583469313</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:22 GMT</pubDate>
     </item>
   </channel>
 </rss>
