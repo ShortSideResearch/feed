@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:00:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:00:37 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$KNOP +17% at $11.71</title>
+      <description><![CDATA[$KNOP +17% at $11.71
+Pre-market watch.
+Squeeze 3/10 · ETB · NO EDGE
+
+KNOT Offshore Partners announced a 12.50-per-unit buyout offer from Knutsen NYK Offshore Tankers, above the 11.71 trading price, providing explicit offer support rather than a clean gap-fade opportunity.]]></description>
+      <link>https://x.com/ShortSideIO/status/2135027663727411480</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2135027663727411480</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:37 GMT</pubDate>
+    </item>
     <item>
       <title>$VBIO +18% at $1.98</title>
       <description><![CDATA[$VBIO +18% at $1.98
@@ -554,17 +565,6 @@ No clear catalyst: MicroAlgo's older profit-growth and quantum-algorithm announc
       <link>https://x.com/ShortSideIO/status/2133578091897479657</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2133578091897479657</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>$PMEC +15% at $0.44</title>
-      <description><![CDATA[$PMEC +15% at $0.44
-Pre-market watch.
-Squeeze 4/10 · ETB · WAIT FOR FAILURE
-
-No clear catalyst: Primech's older company releases cite 6.71 million in cleaning contracts and a non-binding robot-production MOU, neither establishing a fresh trigger for the current gap.]]></description>
-      <link>https://x.com/ShortSideIO/status/2133578075044708864</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2133578075044708864</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
