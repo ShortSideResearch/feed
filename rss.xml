@@ -5,13 +5,24 @@
     <link>https://x.com/ShortSideIO</link>
     <description>Daily gapper analysis and short squeeze risk alerts for traders. Independent research on overvalued stocks.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:00:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:00:08 GMT</lastBuildDate>
     <atom:link href="https://shortsideresearch.github.io/feed/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://pbs.twimg.com/profile_images/ShortSideIO/logo.png</url>
       <title>ShortSide Research</title>
       <link>https://x.com/ShortSideIO</link>
     </image>
+    <item>
+      <title>$QTEX +21% at $0.91</title>
+      <description><![CDATA[$QTEX +21% at $0.91
+Pre-market watch.
+Squeeze 3/10 · ETB · WAIT FOR FAILURE
+
+QTREX announced selection to build a vertical QPU interface for an unnamed quantum-computing company and separately continued an engineering collaboration after rejecting proposed acquisition rights.]]></description>
+      <link>https://x.com/ShortSideIO/status/2138289034107687244</link>
+      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2138289034107687244</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>$DFLI +29% at $1.88</title>
       <description><![CDATA[$DFLI +29% at $1.88
@@ -556,17 +567,6 @@ The Relmada headline reports an IND filing for its bladder-cancer program, a sub
       <link>https://x.com/ShortSideIO/status/2136114749293375891</link>
       <guid isPermaLink="true">https://x.com/ShortSideIO/status/2136114749293375891</guid>
       <pubDate>Thu, 24 Dec 2026 15:00:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>$QXL +18% at $4.06</title>
-      <description><![CDATA[$QXL +18% at $4.06
-Pre-market watch.
-Squeeze 5/10 · HTB · WAIT FOR FAILURE
-
-Quantum X Labs' announcement introduces an electrode-free optical gyroscope design for GPS-independent navigation.]]></description>
-      <link>https://x.com/ShortSideIO/status/2136114728175051070</link>
-      <guid isPermaLink="true">https://x.com/ShortSideIO/status/2136114728175051070</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:13 GMT</pubDate>
     </item>
   </channel>
 </rss>
